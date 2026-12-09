@@ -1,0 +1,11 @@
+supplier_id,supplier_name,component,region,quality_score
+S001,AutoParts India,Brakes,India,88
+S002,Precision Motors,Engine,South Korea,99
+S003,Global Components,Transmission,Japan,93
+S004,Prime Auto Supply,Battery,Germany,94
+S005,TechDrive Systems,Electrical,Germany,92
+S006,Elite Components,Suspension,South Korea,94
+S007,Metro Automotive,Steering,India,87
+S008,Reliable Parts,Tyres,Japan,78
+S009,Advanced Mobility,Cooling,India,95
+S010,Universal Auto,Fuel System,India,86

@@ -1,0 +1,1098 @@
+defect_id,vehicle_id,component,defect_type,severity,supplier_id
+D00001,V00007,Brakes,Brake Noise,High,S001
+D00002,V00007,Steering,Steering Vibration,Low,S007
+D00003,V00007,Engine,Oil Leakage,Medium,S002
+D00004,V00024,Transmission,Transmission Noise,Low,S003
+D00005,V00024,Battery,Charging Failure,Medium,S004
+D00006,V00026,Suspension,Suspension Noise,High,S006
+D00007,V00026,Cooling,Overheating,High,S009
+D00008,V00026,Tyres,Tyre Pressure Issue,Low,S008
+D00009,V00057,Transmission,Gear Shifting Issue,High,S003
+D00010,V00057,Tyres,Uneven Wear,Low,S008
+D00011,V00059,Transmission,Transmission Noise,Medium,S003
+D00012,V00059,Brakes,Brake Failure,Low,S001
+D00013,V00059,Electrical,Sensor Failure,Critical,S005
+D00014,V00075,Transmission,Gear Shifting Issue,Medium,S003
+D00015,V00075,Tyres,Uneven Wear,Low,S008
+D00016,V00092,Fuel System,Fuel Injection Issue,Low,S010
+D00017,V00103,Brakes,Brake Failure,Medium,S001
+D00018,V00105,Transmission,Transmission Noise,Medium,S003
+D00019,V00105,Brakes,Brake Failure,High,S001
+D00020,V00105,Engine,Engine Noise,Low,S002
+D00021,V00120,Steering,Steering Vibration,Medium,S007
+D00022,V00120,Fuel System,Fuel Leakage,High,S010
+D00023,V00125,Electrical,Wiring Issue,Medium,S005
+D00024,V00125,Suspension,Suspension Noise,Medium,S006
+D00025,V00125,Cooling,Coolant Leakage,Medium,S009
+D00026,V00131,Transmission,Transmission Noise,Medium,S003
+D00027,V00131,Fuel System,Fuel Leakage,Medium,S010
+D00028,V00131,Electrical,Sensor Failure,Medium,S005
+D00029,V00134,Fuel System,Fuel Injection Issue,Medium,S010
+D00030,V00139,Electrical,Wiring Issue,Low,S005
+D00031,V00139,Cooling,Coolant Leakage,Low,S009
+D00032,V00163,Electrical,Sensor Failure,Critical,S005
+D00033,V00163,Steering,Alignment Issue,Low,S007
+D00034,V00163,Electrical,Sensor Failure,High,S005
+D00035,V00166,Suspension,Suspension Noise,Medium,S006
+D00036,V00166,Battery,Battery Drain,Medium,S004
+D00037,V00166,Brakes,Brake Noise,Medium,S001
+D00038,V00175,Steering,Steering Vibration,Low,S007
+D00039,V00179,Brakes,Brake Noise,Medium,S001
+D00040,V00179,Fuel System,Fuel Leakage,High,S010
+D00041,V00179,Steering,Steering Vibration,Medium,S007
+D00042,V00186,Battery,Charging Failure,Low,S004
+D00043,V00186,Fuel System,Fuel Injection Issue,Low,S010
+D00044,V00189,Fuel System,Fuel Injection Issue,Low,S010
+D00045,V00189,Suspension,Suspension Noise,Low,S006
+D00046,V00189,Steering,Alignment Issue,High,S007
+D00047,V00207,Engine,Oil Leakage,High,S002
+D00048,V00207,Brakes,Brake Noise,Medium,S001
+D00049,V00223,Brakes,Brake Noise,Medium,S001
+D00050,V00223,Steering,Steering Vibration,Low,S007
+D00051,V00244,Tyres,Uneven Wear,Low,S008
+D00052,V00254,Brakes,Brake Noise,Medium,S001
+D00053,V00254,Electrical,Wiring Issue,Low,S005
+D00054,V00254,Electrical,Sensor Failure,High,S005
+D00055,V00257,Transmission,Gear Shifting Issue,Low,S003
+D00056,V00257,Brakes,Brake Failure,Low,S001
+D00057,V00258,Battery,Battery Drain,Medium,S004
+D00058,V00258,Electrical,Wiring Issue,High,S005
+D00059,V00261,Brakes,Brake Noise,Medium,S001
+D00060,V00261,Tyres,Tyre Pressure Issue,Medium,S008
+D00061,V00261,Suspension,Shock Absorber Failure,High,S006
+D00062,V00270,Transmission,Gear Shifting Issue,Low,S003
+D00063,V00280,Cooling,Overheating,Low,S009
+D00064,V00285,Steering,Alignment Issue,High,S007
+D00065,V00287,Tyres,Tyre Pressure Issue,Low,S008
+D00066,V00287,Electrical,Wiring Issue,Medium,S005
+D00067,V00306,Cooling,Overheating,Medium,S009
+D00068,V00306,Tyres,Uneven Wear,Medium,S008
+D00069,V00306,Cooling,Overheating,High,S009
+D00070,V00308,Steering,Alignment Issue,High,S007
+D00071,V00312,Battery,Charging Failure,Low,S004
+D00072,V00312,Suspension,Shock Absorber Failure,Low,S006
+D00073,V00312,Electrical,Wiring Issue,Low,S005
+D00074,V00321,Steering,Steering Vibration,Medium,S007
+D00075,V00321,Steering,Steering Vibration,Medium,S007
+D00076,V00321,Steering,Alignment Issue,Medium,S007
+D00077,V00324,Electrical,Sensor Failure,Low,S005
+D00078,V00324,Electrical,Sensor Failure,High,S005
+D00079,V00324,Suspension,Suspension Noise,Critical,S006
+D00080,V00343,Transmission,Gear Shifting Issue,High,S003
+D00081,V00343,Brakes,Brake Failure,Medium,S001
+D00082,V00345,Steering,Steering Vibration,High,S007
+D00083,V00360,Suspension,Suspension Noise,Medium,S006
+D00084,V00366,Brakes,Brake Noise,High,S001
+D00085,V00366,Engine,Engine Noise,Medium,S002
+D00086,V00366,Battery,Battery Drain,Medium,S004
+D00087,V00373,Tyres,Tyre Pressure Issue,Critical,S008
+D00088,V00408,Suspension,Shock Absorber Failure,Low,S006
+D00089,V00408,Transmission,Gear Shifting Issue,Medium,S003
+D00090,V00412,Engine,Oil Leakage,Low,S002
+D00091,V00417,Battery,Charging Failure,Medium,S004
+D00092,V00417,Steering,Alignment Issue,Medium,S007
+D00093,V00442,Steering,Steering Vibration,Medium,S007
+D00094,V00442,Battery,Battery Drain,High,S004
+D00095,V00452,Engine,Engine Noise,Critical,S002
+D00096,V00454,Suspension,Shock Absorber Failure,Low,S006
+D00097,V00454,Electrical,Sensor Failure,Low,S005
+D00098,V00456,Tyres,Tyre Pressure Issue,High,S008
+D00099,V00457,Transmission,Gear Shifting Issue,Medium,S003
+D00100,V00469,Fuel System,Fuel Injection Issue,Low,S010
+D00101,V00469,Suspension,Suspension Noise,Low,S006
+D00102,V00475,Suspension,Suspension Noise,Medium,S006
+D00103,V00480,Electrical,Wiring Issue,High,S005
+D00104,V00480,Fuel System,Fuel Injection Issue,Medium,S010
+D00105,V00480,Fuel System,Fuel Leakage,Medium,S010
+D00106,V00499,Brakes,Brake Noise,Low,S001
+D00107,V00499,Electrical,Sensor Failure,Medium,S005
+D00108,V00526,Battery,Charging Failure,Low,S004
+D00109,V00526,Electrical,Wiring Issue,Medium,S005
+D00110,V00526,Suspension,Shock Absorber Failure,Medium,S006
+D00111,V00547,Steering,Steering Vibration,High,S007
+D00112,V00547,Engine,Oil Leakage,High,S002
+D00113,V00547,Brakes,Brake Noise,Medium,S001
+D00114,V00549,Steering,Alignment Issue,Critical,S007
+D00115,V00549,Cooling,Coolant Leakage,Medium,S009
+D00116,V00558,Cooling,Coolant Leakage,Low,S009
+D00117,V00558,Fuel System,Fuel Leakage,Low,S010
+D00118,V00566,Suspension,Shock Absorber Failure,Medium,S006
+D00119,V00566,Battery,Battery Drain,Low,S004
+D00120,V00566,Steering,Alignment Issue,Low,S007
+D00121,V00569,Cooling,Coolant Leakage,Critical,S009
+D00122,V00569,Suspension,Suspension Noise,Low,S006
+D00123,V00569,Tyres,Tyre Pressure Issue,Medium,S008
+D00124,V00575,Battery,Battery Drain,Medium,S004
+D00125,V00575,Tyres,Tyre Pressure Issue,High,S008
+D00126,V00580,Fuel System,Fuel Leakage,Medium,S010
+D00127,V00580,Steering,Steering Vibration,Low,S007
+D00128,V00584,Fuel System,Fuel Leakage,Low,S010
+D00129,V00584,Tyres,Tyre Pressure Issue,Low,S008
+D00130,V00585,Tyres,Tyre Pressure Issue,Medium,S008
+D00131,V00585,Fuel System,Fuel Injection Issue,Low,S010
+D00132,V00592,Battery,Battery Drain,High,S004
+D00133,V00592,Fuel System,Fuel Leakage,Medium,S010
+D00134,V00592,Transmission,Gear Shifting Issue,Medium,S003
+D00135,V00602,Tyres,Tyre Pressure Issue,Medium,S008
+D00136,V00602,Tyres,Tyre Pressure Issue,Medium,S008
+D00137,V00602,Engine,Engine Noise,Medium,S002
+D00138,V00613,Tyres,Uneven Wear,Low,S008
+D00139,V00613,Electrical,Wiring Issue,Medium,S005
+D00140,V00613,Steering,Steering Vibration,Medium,S007
+D00141,V00621,Transmission,Transmission Noise,Medium,S003
+D00142,V00621,Brakes,Brake Noise,Medium,S001
+D00143,V00621,Cooling,Coolant Leakage,High,S009
+D00144,V00629,Tyres,Uneven Wear,Medium,S008
+D00145,V00629,Brakes,Brake Noise,Low,S001
+D00146,V00629,Fuel System,Fuel Injection Issue,Low,S010
+D00147,V00632,Brakes,Brake Noise,Medium,S001
+D00148,V00632,Electrical,Wiring Issue,High,S005
+D00149,V00632,Transmission,Transmission Noise,Medium,S003
+D00150,V00643,Steering,Alignment Issue,High,S007
+D00151,V00660,Fuel System,Fuel Injection Issue,High,S010
+D00152,V00660,Steering,Alignment Issue,Medium,S007
+D00153,V00660,Steering,Steering Vibration,Medium,S007
+D00154,V00666,Battery,Charging Failure,Medium,S004
+D00155,V00666,Electrical,Sensor Failure,High,S005
+D00156,V00666,Engine,Engine Noise,Low,S002
+D00157,V00671,Engine,Oil Leakage,Critical,S002
+D00158,V00671,Steering,Alignment Issue,Low,S007
+D00159,V00671,Steering,Steering Vibration,Medium,S007
+D00160,V00679,Tyres,Tyre Pressure Issue,Medium,S008
+D00161,V00686,Battery,Charging Failure,Critical,S004
+D00162,V00686,Cooling,Overheating,High,S009
+D00163,V00688,Cooling,Coolant Leakage,High,S009
+D00164,V00688,Battery,Battery Drain,Low,S004
+D00165,V00694,Electrical,Sensor Failure,Medium,S005
+D00166,V00698,Electrical,Sensor Failure,Medium,S005
+D00167,V00710,Brakes,Brake Noise,Low,S001
+D00168,V00710,Tyres,Tyre Pressure Issue,Low,S008
+D00169,V00710,Steering,Steering Vibration,High,S007
+D00170,V00733,Battery,Battery Drain,Low,S004
+D00171,V00739,Battery,Charging Failure,Medium,S004
+D00172,V00739,Steering,Steering Vibration,Low,S007
+D00173,V00746,Battery,Battery Drain,Low,S004
+D00174,V00755,Electrical,Wiring Issue,Low,S005
+D00175,V00760,Transmission,Transmission Noise,High,S003
+D00176,V00760,Engine,Engine Noise,Medium,S002
+D00177,V00762,Cooling,Overheating,Medium,S009
+D00178,V00762,Steering,Steering Vibration,Medium,S007
+D00179,V00769,Suspension,Suspension Noise,Low,S006
+D00180,V00774,Transmission,Transmission Noise,High,S003
+D00181,V00774,Electrical,Wiring Issue,High,S005
+D00182,V00785,Engine,Oil Leakage,Low,S002
+D00183,V00787,Cooling,Overheating,Low,S009
+D00184,V00796,Tyres,Uneven Wear,Medium,S008
+D00185,V00797,Transmission,Gear Shifting Issue,Low,S003
+D00186,V00797,Electrical,Sensor Failure,Medium,S005
+D00187,V00803,Suspension,Shock Absorber Failure,High,S006
+D00188,V00803,Brakes,Brake Failure,Medium,S001
+D00189,V00803,Steering,Alignment Issue,Low,S007
+D00190,V00807,Tyres,Uneven Wear,Low,S008
+D00191,V00807,Fuel System,Fuel Injection Issue,Low,S010
+D00192,V00823,Brakes,Brake Noise,Low,S001
+D00193,V00823,Brakes,Brake Noise,Medium,S001
+D00194,V00823,Suspension,Shock Absorber Failure,Medium,S006
+D00195,V00846,Battery,Charging Failure,Medium,S004
+D00196,V00846,Brakes,Brake Failure,High,S001
+D00197,V00854,Cooling,Coolant Leakage,High,S009
+D00198,V00856,Engine,Oil Leakage,Medium,S002
+D00199,V00856,Cooling,Overheating,Low,S009
+D00200,V00856,Steering,Steering Vibration,High,S007
+D00201,V00861,Suspension,Suspension Noise,Medium,S006
+D00202,V00869,Electrical,Wiring Issue,Medium,S005
+D00203,V00887,Suspension,Shock Absorber Failure,Medium,S006
+D00204,V00887,Suspension,Shock Absorber Failure,Medium,S006
+D00205,V00894,Transmission,Gear Shifting Issue,Medium,S003
+D00206,V00904,Steering,Steering Vibration,High,S007
+D00207,V00904,Engine,Engine Noise,Low,S002
+D00208,V00904,Steering,Alignment Issue,Low,S007
+D00209,V00909,Fuel System,Fuel Leakage,High,S010
+D00210,V00909,Steering,Alignment Issue,High,S007
+D00211,V00911,Steering,Steering Vibration,High,S007
+D00212,V00911,Fuel System,Fuel Leakage,Low,S010
+D00213,V00911,Brakes,Brake Failure,Low,S001
+D00214,V00918,Fuel System,Fuel Injection Issue,Low,S010
+D00215,V00918,Suspension,Shock Absorber Failure,Low,S006
+D00216,V00921,Tyres,Uneven Wear,Low,S008
+D00217,V00921,Battery,Charging Failure,Medium,S004
+D00218,V00924,Brakes,Brake Failure,High,S001
+D00219,V00924,Suspension,Suspension Noise,Low,S006
+D00220,V00924,Brakes,Brake Noise,Low,S001
+D00221,V00935,Fuel System,Fuel Injection Issue,Medium,S010
+D00222,V00957,Steering,Alignment Issue,High,S007
+D00223,V00957,Tyres,Uneven Wear,Low,S008
+D00224,V00957,Cooling,Overheating,High,S009
+D00225,V00967,Engine,Oil Leakage,Low,S002
+D00226,V00967,Electrical,Sensor Failure,Medium,S005
+D00227,V00967,Steering,Steering Vibration,High,S007
+D00228,V00969,Engine,Engine Noise,High,S002
+D00229,V00972,Steering,Alignment Issue,Low,S007
+D00230,V00972,Electrical,Sensor Failure,High,S005
+D00231,V00972,Transmission,Transmission Noise,Low,S003
+D00232,V00977,Engine,Oil Leakage,High,S002
+D00233,V00977,Steering,Steering Vibration,Low,S007
+D00234,V00993,Suspension,Suspension Noise,Critical,S006
+D00235,V01005,Brakes,Brake Failure,Low,S001
+D00236,V01058,Electrical,Sensor Failure,Medium,S005
+D00237,V01059,Tyres,Uneven Wear,High,S008
+D00238,V01065,Tyres,Uneven Wear,Low,S008
+D00239,V01065,Fuel System,Fuel Injection Issue,High,S010
+D00240,V01067,Suspension,Suspension Noise,Medium,S006
+D00241,V01067,Fuel System,Fuel Injection Issue,High,S010
+D00242,V01068,Cooling,Coolant Leakage,Medium,S009
+D00243,V01068,Electrical,Sensor Failure,Medium,S005
+D00244,V01068,Electrical,Sensor Failure,High,S005
+D00245,V01076,Battery,Battery Drain,Medium,S004
+D00246,V01082,Cooling,Overheating,Low,S009
+D00247,V01082,Tyres,Uneven Wear,Medium,S008
+D00248,V01103,Brakes,Brake Noise,Low,S001
+D00249,V01103,Transmission,Transmission Noise,High,S003
+D00250,V01111,Fuel System,Fuel Leakage,Medium,S010
+D00251,V01119,Tyres,Uneven Wear,Critical,S008
+D00252,V01119,Transmission,Transmission Noise,Critical,S003
+D00253,V01135,Electrical,Wiring Issue,Medium,S005
+D00254,V01135,Transmission,Transmission Noise,Low,S003
+D00255,V01140,Transmission,Gear Shifting Issue,Low,S003
+D00256,V01140,Cooling,Coolant Leakage,Critical,S009
+D00257,V01154,Tyres,Tyre Pressure Issue,Low,S008
+D00258,V01154,Tyres,Tyre Pressure Issue,Medium,S008
+D00259,V01154,Tyres,Tyre Pressure Issue,Medium,S008
+D00260,V01160,Electrical,Wiring Issue,High,S005
+D00261,V01162,Cooling,Overheating,Medium,S009
+D00262,V01162,Transmission,Transmission Noise,Low,S003
+D00263,V01162,Battery,Battery Drain,High,S004
+D00264,V01172,Battery,Charging Failure,Low,S004
+D00265,V01172,Suspension,Shock Absorber Failure,Low,S006
+D00266,V01173,Brakes,Brake Failure,Low,S001
+D00267,V01173,Brakes,Brake Failure,Medium,S001
+D00268,V01180,Brakes,Brake Failure,Low,S001
+D00269,V01180,Electrical,Wiring Issue,Critical,S005
+D00270,V01198,Cooling,Overheating,Medium,S009
+D00271,V01198,Engine,Oil Leakage,Critical,S002
+D00272,V01202,Engine,Engine Noise,Low,S002
+D00273,V01219,Tyres,Uneven Wear,Low,S008
+D00274,V01232,Steering,Steering Vibration,Medium,S007
+D00275,V01232,Tyres,Uneven Wear,Low,S008
+D00276,V01232,Suspension,Shock Absorber Failure,High,S006
+D00277,V01246,Steering,Steering Vibration,Medium,S007
+D00278,V01246,Steering,Steering Vibration,High,S007
+D00279,V01246,Battery,Battery Drain,Low,S004
+D00280,V01249,Tyres,Uneven Wear,High,S008
+D00281,V01252,Suspension,Suspension Noise,Medium,S006
+D00282,V01252,Electrical,Sensor Failure,Low,S005
+D00283,V01261,Electrical,Wiring Issue,High,S005
+D00284,V01261,Steering,Alignment Issue,Medium,S007
+D00285,V01261,Suspension,Suspension Noise,Critical,S006
+D00286,V01268,Electrical,Wiring Issue,High,S005
+D00287,V01268,Cooling,Coolant Leakage,Low,S009
+D00288,V01268,Cooling,Overheating,Low,S009
+D00289,V01277,Brakes,Brake Noise,Low,S001
+D00290,V01277,Electrical,Wiring Issue,Medium,S005
+D00291,V01303,Steering,Steering Vibration,Low,S007
+D00292,V01313,Brakes,Brake Noise,Medium,S001
+D00293,V01317,Brakes,Brake Failure,Low,S001
+D00294,V01317,Tyres,Tyre Pressure Issue,High,S008
+D00295,V01317,Suspension,Shock Absorber Failure,Medium,S006
+D00296,V01318,Engine,Oil Leakage,Low,S002
+D00297,V01318,Battery,Battery Drain,Critical,S004
+D00298,V01325,Cooling,Coolant Leakage,Low,S009
+D00299,V01332,Engine,Engine Noise,High,S002
+D00300,V01332,Tyres,Tyre Pressure Issue,Low,S008
+D00301,V01334,Engine,Oil Leakage,Medium,S002
+D00302,V01339,Battery,Charging Failure,Medium,S004
+D00303,V01339,Tyres,Uneven Wear,Low,S008
+D00304,V01339,Cooling,Coolant Leakage,Low,S009
+D00305,V01354,Brakes,Brake Failure,Low,S001
+D00306,V01354,Battery,Charging Failure,Low,S004
+D00307,V01367,Suspension,Suspension Noise,Medium,S006
+D00308,V01367,Brakes,Brake Noise,Medium,S001
+D00309,V01367,Cooling,Overheating,Medium,S009
+D00310,V01372,Electrical,Wiring Issue,Critical,S005
+D00311,V01372,Cooling,Overheating,Medium,S009
+D00312,V01414,Brakes,Brake Failure,Medium,S001
+D00313,V01414,Brakes,Brake Noise,Medium,S001
+D00314,V01414,Battery,Charging Failure,Low,S004
+D00315,V01418,Cooling,Coolant Leakage,Low,S009
+D00316,V01437,Suspension,Suspension Noise,Critical,S006
+D00317,V01437,Transmission,Gear Shifting Issue,High,S003
+D00318,V01437,Steering,Steering Vibration,Low,S007
+D00319,V01443,Transmission,Transmission Noise,High,S003
+D00320,V01443,Transmission,Transmission Noise,Low,S003
+D00321,V01443,Engine,Oil Leakage,Critical,S002
+D00322,V01452,Battery,Battery Drain,High,S004
+D00323,V01452,Battery,Battery Drain,High,S004
+D00324,V01452,Battery,Charging Failure,High,S004
+D00325,V01480,Steering,Steering Vibration,Medium,S007
+D00326,V01480,Fuel System,Fuel Leakage,High,S010
+D00327,V01483,Brakes,Brake Noise,Critical,S001
+D00328,V01483,Brakes,Brake Failure,High,S001
+D00329,V01483,Transmission,Gear Shifting Issue,High,S003
+D00330,V01491,Battery,Charging Failure,Low,S004
+D00331,V01491,Fuel System,Fuel Injection Issue,Low,S010
+D00332,V01512,Fuel System,Fuel Injection Issue,Medium,S010
+D00333,V01512,Battery,Charging Failure,High,S004
+D00334,V01516,Battery,Battery Drain,Medium,S004
+D00335,V01516,Cooling,Coolant Leakage,Low,S009
+D00336,V01516,Electrical,Sensor Failure,Low,S005
+D00337,V01518,Electrical,Sensor Failure,Medium,S005
+D00338,V01528,Electrical,Sensor Failure,Low,S005
+D00339,V01528,Fuel System,Fuel Injection Issue,High,S010
+D00340,V01528,Cooling,Coolant Leakage,Medium,S009
+D00341,V01548,Brakes,Brake Noise,High,S001
+D00342,V01548,Engine,Oil Leakage,High,S002
+D00343,V01548,Brakes,Brake Noise,Medium,S001
+D00344,V01551,Electrical,Sensor Failure,High,S005
+D00345,V01551,Steering,Steering Vibration,Low,S007
+D00346,V01551,Engine,Engine Noise,Low,S002
+D00347,V01558,Steering,Steering Vibration,Low,S007
+D00348,V01565,Battery,Battery Drain,High,S004
+D00349,V01565,Steering,Steering Vibration,Low,S007
+D00350,V01565,Battery,Battery Drain,Medium,S004
+D00351,V01566,Brakes,Brake Noise,Medium,S001
+D00352,V01566,Transmission,Transmission Noise,Medium,S003
+D00353,V01566,Suspension,Shock Absorber Failure,Low,S006
+D00354,V01568,Engine,Oil Leakage,High,S002
+D00355,V01568,Engine,Engine Noise,Medium,S002
+D00356,V01571,Suspension,Shock Absorber Failure,Medium,S006
+D00357,V01571,Fuel System,Fuel Leakage,High,S010
+D00358,V01574,Transmission,Transmission Noise,High,S003
+D00359,V01597,Suspension,Suspension Noise,Low,S006
+D00360,V01597,Battery,Charging Failure,Low,S004
+D00361,V01613,Battery,Battery Drain,Low,S004
+D00362,V01618,Brakes,Brake Noise,Medium,S001
+D00363,V01618,Electrical,Wiring Issue,Medium,S005
+D00364,V01619,Fuel System,Fuel Leakage,Low,S010
+D00365,V01619,Engine,Oil Leakage,Low,S002
+D00366,V01621,Cooling,Overheating,Medium,S009
+D00367,V01621,Steering,Alignment Issue,Low,S007
+D00368,V01621,Transmission,Gear Shifting Issue,High,S003
+D00369,V01643,Brakes,Brake Noise,High,S001
+D00370,V01649,Tyres,Tyre Pressure Issue,Low,S008
+D00371,V01649,Engine,Oil Leakage,High,S002
+D00372,V01649,Battery,Battery Drain,High,S004
+D00373,V01654,Engine,Engine Noise,Low,S002
+D00374,V01654,Fuel System,Fuel Injection Issue,Medium,S010
+D00375,V01690,Battery,Battery Drain,Low,S004
+D00376,V01719,Brakes,Brake Noise,Low,S001
+D00377,V01752,Cooling,Overheating,Medium,S009
+D00378,V01752,Electrical,Sensor Failure,Medium,S005
+D00379,V01752,Electrical,Wiring Issue,Critical,S005
+D00380,V01768,Tyres,Uneven Wear,High,S008
+D00381,V01768,Fuel System,Fuel Injection Issue,Critical,S010
+D00382,V01771,Steering,Steering Vibration,High,S007
+D00383,V01771,Brakes,Brake Noise,Low,S001
+D00384,V01771,Transmission,Gear Shifting Issue,Medium,S003
+D00385,V01776,Electrical,Wiring Issue,Medium,S005
+D00386,V01776,Suspension,Suspension Noise,Low,S006
+D00387,V01796,Battery,Battery Drain,High,S004
+D00388,V01796,Electrical,Sensor Failure,High,S005
+D00389,V01796,Suspension,Suspension Noise,Low,S006
+D00390,V01813,Fuel System,Fuel Injection Issue,Medium,S010
+D00391,V01813,Brakes,Brake Failure,Medium,S001
+D00392,V01816,Fuel System,Fuel Injection Issue,Medium,S010
+D00393,V01841,Engine,Oil Leakage,Low,S002
+D00394,V01841,Tyres,Uneven Wear,Medium,S008
+D00395,V01841,Transmission,Transmission Noise,Medium,S003
+D00396,V01847,Steering,Steering Vibration,Medium,S007
+D00397,V01847,Steering,Steering Vibration,High,S007
+D00398,V01852,Brakes,Brake Failure,Medium,S001
+D00399,V01852,Fuel System,Fuel Injection Issue,High,S010
+D00400,V01857,Steering,Steering Vibration,Medium,S007
+D00401,V01857,Battery,Charging Failure,High,S004
+D00402,V01864,Suspension,Shock Absorber Failure,Medium,S006
+D00403,V01864,Tyres,Tyre Pressure Issue,Low,S008
+D00404,V01864,Tyres,Tyre Pressure Issue,Medium,S008
+D00405,V01866,Cooling,Coolant Leakage,High,S009
+D00406,V01870,Engine,Oil Leakage,Medium,S002
+D00407,V01877,Tyres,Tyre Pressure Issue,Critical,S008
+D00408,V01890,Transmission,Transmission Noise,Low,S003
+D00409,V01906,Brakes,Brake Noise,Low,S001
+D00410,V01907,Tyres,Tyre Pressure Issue,Critical,S008
+D00411,V01907,Brakes,Brake Noise,Medium,S001
+D00412,V01907,Suspension,Shock Absorber Failure,Low,S006
+D00413,V01920,Transmission,Gear Shifting Issue,Medium,S003
+D00414,V01928,Suspension,Shock Absorber Failure,Low,S006
+D00415,V01928,Battery,Battery Drain,Low,S004
+D00416,V01928,Fuel System,Fuel Leakage,Medium,S010
+D00417,V01957,Electrical,Wiring Issue,Medium,S005
+D00418,V01962,Steering,Alignment Issue,Medium,S007
+D00419,V01962,Steering,Steering Vibration,Low,S007
+D00420,V01962,Engine,Engine Noise,Low,S002
+D00421,V01964,Engine,Engine Noise,Medium,S002
+D00422,V01964,Fuel System,Fuel Injection Issue,Low,S010
+D00423,V01964,Fuel System,Fuel Injection Issue,Low,S010
+D00424,V01965,Fuel System,Fuel Injection Issue,High,S010
+D00425,V01965,Transmission,Gear Shifting Issue,High,S003
+D00426,V01965,Battery,Charging Failure,High,S004
+D00427,V01971,Battery,Charging Failure,Medium,S004
+D00428,V01971,Transmission,Gear Shifting Issue,Low,S003
+D00429,V01972,Fuel System,Fuel Leakage,Low,S010
+D00430,V01972,Fuel System,Fuel Injection Issue,Low,S010
+D00431,V01972,Transmission,Gear Shifting Issue,Low,S003
+D00432,V01984,Transmission,Transmission Noise,Low,S003
+D00433,V01999,Cooling,Coolant Leakage,Low,S009
+D00434,V02004,Tyres,Uneven Wear,Medium,S008
+D00435,V02004,Tyres,Uneven Wear,High,S008
+D00436,V02004,Fuel System,Fuel Injection Issue,Low,S010
+D00437,V02010,Cooling,Overheating,Low,S009
+D00438,V02010,Battery,Battery Drain,Low,S004
+D00439,V02011,Transmission,Gear Shifting Issue,Low,S003
+D00440,V02011,Fuel System,Fuel Leakage,Medium,S010
+D00441,V02011,Tyres,Tyre Pressure Issue,Medium,S008
+D00442,V02014,Suspension,Suspension Noise,Medium,S006
+D00443,V02014,Brakes,Brake Failure,High,S001
+D00444,V02020,Transmission,Transmission Noise,Low,S003
+D00445,V02020,Electrical,Wiring Issue,High,S005
+D00446,V02020,Brakes,Brake Failure,High,S001
+D00447,V02032,Electrical,Sensor Failure,Low,S005
+D00448,V02032,Brakes,Brake Failure,Medium,S001
+D00449,V02032,Brakes,Brake Noise,Medium,S001
+D00450,V02035,Tyres,Tyre Pressure Issue,Medium,S008
+D00451,V02038,Suspension,Shock Absorber Failure,Medium,S006
+D00452,V02057,Suspension,Shock Absorber Failure,Medium,S006
+D00453,V02058,Cooling,Coolant Leakage,Medium,S009
+D00454,V02058,Battery,Charging Failure,Medium,S004
+D00455,V02061,Transmission,Transmission Noise,Medium,S003
+D00456,V02061,Transmission,Transmission Noise,High,S003
+D00457,V02065,Tyres,Uneven Wear,Low,S008
+D00458,V02065,Brakes,Brake Failure,High,S001
+D00459,V02065,Cooling,Coolant Leakage,Low,S009
+D00460,V02082,Steering,Alignment Issue,High,S007
+D00461,V02082,Electrical,Sensor Failure,Medium,S005
+D00462,V02082,Transmission,Gear Shifting Issue,Medium,S003
+D00463,V02093,Steering,Alignment Issue,Low,S007
+D00464,V02096,Suspension,Shock Absorber Failure,Low,S006
+D00465,V02096,Tyres,Uneven Wear,Medium,S008
+D00466,V02101,Fuel System,Fuel Injection Issue,Low,S010
+D00467,V02106,Brakes,Brake Noise,Low,S001
+D00468,V02106,Fuel System,Fuel Leakage,High,S010
+D00469,V02106,Cooling,Coolant Leakage,Low,S009
+D00470,V02118,Cooling,Coolant Leakage,Low,S009
+D00471,V02118,Brakes,Brake Noise,Low,S001
+D00472,V02122,Electrical,Wiring Issue,Critical,S005
+D00473,V02122,Tyres,Tyre Pressure Issue,High,S008
+D00474,V02130,Steering,Alignment Issue,High,S007
+D00475,V02130,Brakes,Brake Noise,Low,S001
+D00476,V02130,Electrical,Wiring Issue,Medium,S005
+D00477,V02132,Brakes,Brake Noise,Low,S001
+D00478,V02138,Battery,Battery Drain,Low,S004
+D00479,V02138,Electrical,Wiring Issue,Low,S005
+D00480,V02140,Brakes,Brake Failure,Low,S001
+D00481,V02140,Brakes,Brake Noise,Medium,S001
+D00482,V02152,Steering,Steering Vibration,Medium,S007
+D00483,V02155,Battery,Charging Failure,Low,S004
+D00484,V02168,Suspension,Suspension Noise,High,S006
+D00485,V02168,Electrical,Wiring Issue,Critical,S005
+D00486,V02168,Electrical,Wiring Issue,Medium,S005
+D00487,V02172,Suspension,Suspension Noise,Medium,S006
+D00488,V02172,Transmission,Gear Shifting Issue,Medium,S003
+D00489,V02190,Transmission,Transmission Noise,High,S003
+D00490,V02196,Electrical,Sensor Failure,Low,S005
+D00491,V02196,Engine,Oil Leakage,High,S002
+D00492,V02196,Electrical,Sensor Failure,High,S005
+D00493,V02207,Transmission,Transmission Noise,Medium,S003
+D00494,V02207,Cooling,Coolant Leakage,Low,S009
+D00495,V02224,Brakes,Brake Noise,Low,S001
+D00496,V02224,Battery,Charging Failure,Medium,S004
+D00497,V02224,Electrical,Sensor Failure,Low,S005
+D00498,V02228,Brakes,Brake Failure,Low,S001
+D00499,V02228,Battery,Battery Drain,High,S004
+D00500,V02228,Electrical,Sensor Failure,Low,S005
+D00501,V02235,Brakes,Brake Noise,High,S001
+D00502,V02235,Tyres,Uneven Wear,High,S008
+D00503,V02235,Fuel System,Fuel Injection Issue,High,S010
+D00504,V02236,Brakes,Brake Noise,Critical,S001
+D00505,V02236,Fuel System,Fuel Injection Issue,Medium,S010
+D00506,V02236,Brakes,Brake Failure,Low,S001
+D00507,V02251,Steering,Alignment Issue,Low,S007
+D00508,V02251,Engine,Engine Noise,Low,S002
+D00509,V02255,Suspension,Shock Absorber Failure,Medium,S006
+D00510,V02255,Cooling,Coolant Leakage,Low,S009
+D00511,V02255,Steering,Steering Vibration,Medium,S007
+D00512,V02259,Tyres,Uneven Wear,Medium,S008
+D00513,V02259,Battery,Charging Failure,High,S004
+D00514,V02259,Steering,Alignment Issue,Medium,S007
+D00515,V02268,Brakes,Brake Failure,Medium,S001
+D00516,V02268,Suspension,Suspension Noise,Medium,S006
+D00517,V02268,Tyres,Tyre Pressure Issue,Low,S008
+D00518,V02269,Tyres,Uneven Wear,High,S008
+D00519,V02272,Fuel System,Fuel Leakage,Medium,S010
+D00520,V02283,Steering,Alignment Issue,Low,S007
+D00521,V02283,Battery,Battery Drain,Low,S004
+D00522,V02288,Fuel System,Fuel Injection Issue,Medium,S010
+D00523,V02288,Brakes,Brake Failure,Medium,S001
+D00524,V02309,Tyres,Uneven Wear,Critical,S008
+D00525,V02309,Brakes,Brake Noise,Critical,S001
+D00526,V02317,Suspension,Shock Absorber Failure,High,S006
+D00527,V02317,Electrical,Sensor Failure,Low,S005
+D00528,V02317,Suspension,Shock Absorber Failure,Medium,S006
+D00529,V02323,Suspension,Shock Absorber Failure,High,S006
+D00530,V02323,Transmission,Transmission Noise,Medium,S003
+D00531,V02323,Cooling,Coolant Leakage,Low,S009
+D00532,V02333,Suspension,Shock Absorber Failure,Low,S006
+D00533,V02338,Electrical,Sensor Failure,Low,S005
+D00534,V02350,Engine,Oil Leakage,High,S002
+D00535,V02350,Cooling,Coolant Leakage,Medium,S009
+D00536,V02350,Tyres,Tyre Pressure Issue,Critical,S008
+D00537,V02352,Cooling,Coolant Leakage,Low,S009
+D00538,V02352,Electrical,Wiring Issue,High,S005
+D00539,V02354,Transmission,Transmission Noise,Medium,S003
+D00540,V02354,Electrical,Wiring Issue,Low,S005
+D00541,V02354,Fuel System,Fuel Leakage,Critical,S010
+D00542,V02356,Battery,Battery Drain,Medium,S004
+D00543,V02356,Fuel System,Fuel Leakage,Low,S010
+D00544,V02374,Brakes,Brake Failure,Low,S001
+D00545,V02374,Battery,Battery Drain,Medium,S004
+D00546,V02374,Tyres,Tyre Pressure Issue,Medium,S008
+D00547,V02382,Tyres,Tyre Pressure Issue,Low,S008
+D00548,V02382,Battery,Battery Drain,Low,S004
+D00549,V02385,Cooling,Overheating,Medium,S009
+D00550,V02385,Cooling,Overheating,Medium,S009
+D00551,V02385,Engine,Engine Noise,Low,S002
+D00552,V02401,Engine,Engine Noise,Low,S002
+D00553,V02401,Brakes,Brake Failure,Critical,S001
+D00554,V02401,Engine,Engine Noise,High,S002
+D00555,V02407,Electrical,Sensor Failure,High,S005
+D00556,V02407,Steering,Alignment Issue,Low,S007
+D00557,V02412,Tyres,Uneven Wear,High,S008
+D00558,V02412,Electrical,Sensor Failure,Low,S005
+D00559,V02416,Suspension,Shock Absorber Failure,Low,S006
+D00560,V02416,Transmission,Transmission Noise,Medium,S003
+D00561,V02416,Cooling,Overheating,Medium,S009
+D00562,V02429,Electrical,Sensor Failure,Low,S005
+D00563,V02440,Engine,Oil Leakage,Low,S002
+D00564,V02442,Suspension,Suspension Noise,Low,S006
+D00565,V02442,Engine,Engine Noise,Medium,S002
+D00566,V02448,Engine,Engine Noise,High,S002
+D00567,V02448,Battery,Battery Drain,Low,S004
+D00568,V02455,Electrical,Sensor Failure,Medium,S005
+D00569,V02470,Steering,Alignment Issue,Critical,S007
+D00570,V02470,Suspension,Suspension Noise,Low,S006
+D00571,V02474,Battery,Charging Failure,Low,S004
+D00572,V02482,Suspension,Shock Absorber Failure,Low,S006
+D00573,V02482,Brakes,Brake Failure,Medium,S001
+D00574,V02491,Electrical,Sensor Failure,Low,S005
+D00575,V02491,Suspension,Suspension Noise,High,S006
+D00576,V02498,Brakes,Brake Noise,Medium,S001
+D00577,V02506,Transmission,Gear Shifting Issue,Low,S003
+D00578,V02506,Steering,Alignment Issue,Medium,S007
+D00579,V02534,Brakes,Brake Failure,Low,S001
+D00580,V02544,Transmission,Transmission Noise,Low,S003
+D00581,V02544,Battery,Battery Drain,Medium,S004
+D00582,V02544,Transmission,Gear Shifting Issue,High,S003
+D00583,V02547,Transmission,Transmission Noise,High,S003
+D00584,V02547,Suspension,Suspension Noise,Medium,S006
+D00585,V02549,Steering,Steering Vibration,Low,S007
+D00586,V02549,Electrical,Sensor Failure,Medium,S005
+D00587,V02560,Steering,Steering Vibration,Medium,S007
+D00588,V02566,Fuel System,Fuel Leakage,Low,S010
+D00589,V02566,Transmission,Gear Shifting Issue,Low,S003
+D00590,V02576,Brakes,Brake Failure,Medium,S001
+D00591,V02576,Suspension,Suspension Noise,High,S006
+D00592,V02578,Brakes,Brake Failure,Low,S001
+D00593,V02578,Fuel System,Fuel Injection Issue,Medium,S010
+D00594,V02585,Suspension,Shock Absorber Failure,Low,S006
+D00595,V02585,Cooling,Coolant Leakage,Low,S009
+D00596,V02585,Suspension,Shock Absorber Failure,Medium,S006
+D00597,V02592,Steering,Steering Vibration,Low,S007
+D00598,V02593,Electrical,Sensor Failure,Medium,S005
+D00599,V02593,Battery,Battery Drain,Medium,S004
+D00600,V02593,Brakes,Brake Failure,Medium,S001
+D00601,V02596,Electrical,Sensor Failure,Critical,S005
+D00602,V02596,Electrical,Wiring Issue,Medium,S005
+D00603,V02599,Cooling,Overheating,Critical,S009
+D00604,V02609,Steering,Alignment Issue,High,S007
+D00605,V02609,Tyres,Uneven Wear,Low,S008
+D00606,V02639,Suspension,Shock Absorber Failure,High,S006
+D00607,V02639,Suspension,Suspension Noise,Low,S006
+D00608,V02639,Fuel System,Fuel Injection Issue,High,S010
+D00609,V02641,Transmission,Transmission Noise,High,S003
+D00610,V02641,Tyres,Tyre Pressure Issue,Critical,S008
+D00611,V02648,Battery,Battery Drain,Low,S004
+D00612,V02648,Engine,Oil Leakage,High,S002
+D00613,V02679,Fuel System,Fuel Leakage,Medium,S010
+D00614,V02679,Fuel System,Fuel Leakage,High,S010
+D00615,V02680,Engine,Engine Noise,Low,S002
+D00616,V02680,Suspension,Suspension Noise,Medium,S006
+D00617,V02692,Cooling,Overheating,Medium,S009
+D00618,V02692,Engine,Oil Leakage,High,S002
+D00619,V02710,Transmission,Gear Shifting Issue,Low,S003
+D00620,V02710,Engine,Oil Leakage,Low,S002
+D00621,V02720,Brakes,Brake Failure,Critical,S001
+D00622,V02725,Transmission,Transmission Noise,High,S003
+D00623,V02725,Tyres,Tyre Pressure Issue,High,S008
+D00624,V02725,Battery,Battery Drain,Critical,S004
+D00625,V02748,Transmission,Transmission Noise,Medium,S003
+D00626,V02748,Electrical,Wiring Issue,Critical,S005
+D00627,V02748,Suspension,Suspension Noise,Medium,S006
+D00628,V02767,Transmission,Transmission Noise,Low,S003
+D00629,V02767,Electrical,Sensor Failure,Medium,S005
+D00630,V02767,Cooling,Coolant Leakage,Medium,S009
+D00631,V02778,Transmission,Transmission Noise,High,S003
+D00632,V02778,Brakes,Brake Failure,High,S001
+D00633,V02780,Electrical,Wiring Issue,Medium,S005
+D00634,V02780,Cooling,Coolant Leakage,Medium,S009
+D00635,V02787,Brakes,Brake Noise,Medium,S001
+D00636,V02787,Engine,Oil Leakage,Low,S002
+D00637,V02825,Tyres,Tyre Pressure Issue,Medium,S008
+D00638,V02825,Battery,Charging Failure,Low,S004
+D00639,V02825,Cooling,Overheating,Medium,S009
+D00640,V02829,Electrical,Wiring Issue,Low,S005
+D00641,V02837,Tyres,Tyre Pressure Issue,Medium,S008
+D00642,V02837,Brakes,Brake Failure,Low,S001
+D00643,V02851,Electrical,Wiring Issue,Critical,S005
+D00644,V02865,Suspension,Shock Absorber Failure,Medium,S006
+D00645,V02865,Battery,Battery Drain,Medium,S004
+D00646,V02865,Suspension,Shock Absorber Failure,Low,S006
+D00647,V02872,Transmission,Gear Shifting Issue,Medium,S003
+D00648,V02894,Cooling,Overheating,Medium,S009
+D00649,V02931,Electrical,Wiring Issue,Medium,S005
+D00650,V02931,Transmission,Transmission Noise,Low,S003
+D00651,V02941,Fuel System,Fuel Injection Issue,Medium,S010
+D00652,V02941,Battery,Battery Drain,High,S004
+D00653,V02958,Steering,Steering Vibration,High,S007
+D00654,V02958,Fuel System,Fuel Leakage,Low,S010
+D00655,V02968,Cooling,Overheating,Medium,S009
+D00656,V02968,Transmission,Transmission Noise,Critical,S003
+D00657,V02975,Suspension,Shock Absorber Failure,Low,S006
+D00658,V02975,Tyres,Tyre Pressure Issue,Low,S008
+D00659,V02979,Steering,Alignment Issue,High,S007
+D00660,V02984,Brakes,Brake Failure,High,S001
+D00661,V02984,Fuel System,Fuel Injection Issue,Critical,S010
+D00662,V02984,Battery,Battery Drain,Medium,S004
+D00663,V02997,Tyres,Tyre Pressure Issue,Medium,S008
+D00664,V02997,Battery,Battery Drain,Medium,S004
+D00665,V02998,Fuel System,Fuel Leakage,Low,S010
+D00666,V02998,Electrical,Wiring Issue,Low,S005
+D00667,V02998,Steering,Steering Vibration,High,S007
+D00668,V03002,Transmission,Transmission Noise,Critical,S003
+D00669,V03002,Cooling,Coolant Leakage,Critical,S009
+D00670,V03002,Battery,Charging Failure,Medium,S004
+D00671,V03003,Brakes,Brake Failure,High,S001
+D00672,V03024,Transmission,Transmission Noise,Low,S003
+D00673,V03024,Transmission,Transmission Noise,Low,S003
+D00674,V03024,Fuel System,Fuel Injection Issue,Low,S010
+D00675,V03035,Engine,Engine Noise,Medium,S002
+D00676,V03035,Brakes,Brake Noise,Medium,S001
+D00677,V03042,Electrical,Wiring Issue,Medium,S005
+D00678,V03042,Electrical,Wiring Issue,High,S005
+D00679,V03043,Transmission,Transmission Noise,Medium,S003
+D00680,V03043,Electrical,Wiring Issue,Low,S005
+D00681,V03045,Cooling,Coolant Leakage,Low,S009
+D00682,V03050,Electrical,Wiring Issue,Medium,S005
+D00683,V03050,Battery,Charging Failure,Low,S004
+D00684,V03050,Battery,Charging Failure,Low,S004
+D00685,V03084,Fuel System,Fuel Leakage,Low,S010
+D00686,V03084,Brakes,Brake Failure,Low,S001
+D00687,V03104,Battery,Charging Failure,Medium,S004
+D00688,V03106,Engine,Engine Noise,Low,S002
+D00689,V03106,Fuel System,Fuel Leakage,Low,S010
+D00690,V03120,Suspension,Suspension Noise,High,S006
+D00691,V03141,Brakes,Brake Noise,Low,S001
+D00692,V03154,Transmission,Gear Shifting Issue,High,S003
+D00693,V03154,Steering,Alignment Issue,Medium,S007
+D00694,V03154,Tyres,Uneven Wear,Low,S008
+D00695,V03164,Tyres,Tyre Pressure Issue,Medium,S008
+D00696,V03164,Suspension,Shock Absorber Failure,High,S006
+D00697,V03164,Transmission,Transmission Noise,Medium,S003
+D00698,V03165,Steering,Alignment Issue,Low,S007
+D00699,V03180,Electrical,Sensor Failure,Medium,S005
+D00700,V03180,Suspension,Shock Absorber Failure,Medium,S006
+D00701,V03180,Fuel System,Fuel Leakage,Low,S010
+D00702,V03185,Electrical,Sensor Failure,Low,S005
+D00703,V03186,Tyres,Tyre Pressure Issue,Low,S008
+D00704,V03192,Tyres,Uneven Wear,High,S008
+D00705,V03193,Steering,Alignment Issue,Low,S007
+D00706,V03193,Suspension,Shock Absorber Failure,High,S006
+D00707,V03193,Fuel System,Fuel Injection Issue,High,S010
+D00708,V03197,Engine,Oil Leakage,Low,S002
+D00709,V03197,Electrical,Wiring Issue,Medium,S005
+D00710,V03198,Electrical,Wiring Issue,Medium,S005
+D00711,V03198,Tyres,Uneven Wear,Medium,S008
+D00712,V03198,Transmission,Transmission Noise,Low,S003
+D00713,V03215,Brakes,Brake Noise,Low,S001
+D00714,V03215,Tyres,Tyre Pressure Issue,Low,S008
+D00715,V03215,Engine,Engine Noise,High,S002
+D00716,V03217,Brakes,Brake Failure,Medium,S001
+D00717,V03217,Steering,Steering Vibration,Low,S007
+D00718,V03217,Cooling,Coolant Leakage,Low,S009
+D00719,V03219,Fuel System,Fuel Injection Issue,High,S010
+D00720,V03228,Transmission,Transmission Noise,Low,S003
+D00721,V03230,Steering,Steering Vibration,Low,S007
+D00722,V03233,Cooling,Overheating,High,S009
+D00723,V03233,Brakes,Brake Failure,High,S001
+D00724,V03233,Brakes,Brake Failure,Low,S001
+D00725,V03259,Transmission,Transmission Noise,Low,S003
+D00726,V03259,Fuel System,Fuel Injection Issue,High,S010
+D00727,V03269,Fuel System,Fuel Injection Issue,Low,S010
+D00728,V03269,Cooling,Overheating,Medium,S009
+D00729,V03277,Steering,Steering Vibration,Medium,S007
+D00730,V03277,Battery,Battery Drain,Medium,S004
+D00731,V03303,Battery,Battery Drain,Critical,S004
+D00732,V03303,Brakes,Brake Noise,Low,S001
+D00733,V03305,Suspension,Suspension Noise,High,S006
+D00734,V03305,Cooling,Coolant Leakage,Medium,S009
+D00735,V03305,Transmission,Transmission Noise,Low,S003
+D00736,V03308,Transmission,Transmission Noise,Low,S003
+D00737,V03319,Brakes,Brake Failure,Low,S001
+D00738,V03344,Fuel System,Fuel Injection Issue,Low,S010
+D00739,V03344,Tyres,Tyre Pressure Issue,Medium,S008
+D00740,V03344,Suspension,Suspension Noise,Medium,S006
+D00741,V03345,Battery,Battery Drain,Low,S004
+D00742,V03345,Battery,Battery Drain,Low,S004
+D00743,V03351,Steering,Steering Vibration,Medium,S007
+D00744,V03357,Cooling,Overheating,Medium,S009
+D00745,V03357,Cooling,Coolant Leakage,High,S009
+D00746,V03357,Battery,Battery Drain,Low,S004
+D00747,V03363,Fuel System,Fuel Injection Issue,Critical,S010
+D00748,V03370,Fuel System,Fuel Leakage,High,S010
+D00749,V03370,Brakes,Brake Noise,Low,S001
+D00750,V03379,Cooling,Coolant Leakage,Medium,S009
+D00751,V03391,Electrical,Sensor Failure,High,S005
+D00752,V03391,Cooling,Coolant Leakage,Low,S009
+D00753,V03392,Fuel System,Fuel Leakage,Medium,S010
+D00754,V03392,Suspension,Suspension Noise,Low,S006
+D00755,V03402,Brakes,Brake Failure,Medium,S001
+D00756,V03403,Tyres,Tyre Pressure Issue,Low,S008
+D00757,V03408,Suspension,Shock Absorber Failure,High,S006
+D00758,V03410,Transmission,Gear Shifting Issue,Medium,S003
+D00759,V03410,Battery,Battery Drain,Medium,S004
+D00760,V03410,Brakes,Brake Noise,Low,S001
+D00761,V03414,Fuel System,Fuel Injection Issue,Low,S010
+D00762,V03414,Tyres,Tyre Pressure Issue,High,S008
+D00763,V03431,Cooling,Coolant Leakage,Medium,S009
+D00764,V03431,Steering,Steering Vibration,Medium,S007
+D00765,V03431,Battery,Charging Failure,High,S004
+D00766,V03434,Electrical,Wiring Issue,Medium,S005
+D00767,V03436,Suspension,Suspension Noise,Low,S006
+D00768,V03436,Steering,Steering Vibration,Medium,S007
+D00769,V03456,Engine,Oil Leakage,Medium,S002
+D00770,V03456,Brakes,Brake Noise,High,S001
+D00771,V03468,Brakes,Brake Failure,Low,S001
+D00772,V03468,Transmission,Transmission Noise,Medium,S003
+D00773,V03481,Engine,Oil Leakage,High,S002
+D00774,V03481,Steering,Alignment Issue,Low,S007
+D00775,V03485,Suspension,Shock Absorber Failure,Medium,S006
+D00776,V03485,Tyres,Uneven Wear,Medium,S008
+D00777,V03492,Suspension,Shock Absorber Failure,Low,S006
+D00778,V03492,Engine,Oil Leakage,Low,S002
+D00779,V03518,Brakes,Brake Noise,High,S001
+D00780,V03518,Tyres,Uneven Wear,Medium,S008
+D00781,V03518,Steering,Steering Vibration,Medium,S007
+D00782,V03521,Electrical,Wiring Issue,Medium,S005
+D00783,V03521,Suspension,Suspension Noise,Medium,S006
+D00784,V03521,Cooling,Overheating,Low,S009
+D00785,V03524,Engine,Oil Leakage,Medium,S002
+D00786,V03524,Electrical,Sensor Failure,Critical,S005
+D00787,V03524,Tyres,Uneven Wear,Critical,S008
+D00788,V03552,Steering,Steering Vibration,Low,S007
+D00789,V03552,Engine,Engine Noise,High,S002
+D00790,V03552,Transmission,Gear Shifting Issue,Low,S003
+D00791,V03566,Electrical,Wiring Issue,Medium,S005
+D00792,V03566,Battery,Battery Drain,Low,S004
+D00793,V03575,Engine,Oil Leakage,Low,S002
+D00794,V03575,Electrical,Wiring Issue,Low,S005
+D00795,V03575,Fuel System,Fuel Injection Issue,Medium,S010
+D00796,V03576,Steering,Steering Vibration,Low,S007
+D00797,V03578,Engine,Oil Leakage,Medium,S002
+D00798,V03578,Engine,Engine Noise,Low,S002
+D00799,V03578,Suspension,Suspension Noise,Low,S006
+D00800,V03583,Transmission,Gear Shifting Issue,High,S003
+D00801,V03584,Brakes,Brake Failure,Medium,S001
+D00802,V03594,Tyres,Tyre Pressure Issue,Medium,S008
+D00803,V03594,Fuel System,Fuel Injection Issue,Medium,S010
+D00804,V03594,Suspension,Suspension Noise,High,S006
+D00805,V03605,Steering,Steering Vibration,High,S007
+D00806,V03605,Engine,Engine Noise,Low,S002
+D00807,V03605,Steering,Alignment Issue,Medium,S007
+D00808,V03611,Engine,Oil Leakage,High,S002
+D00809,V03622,Tyres,Uneven Wear,High,S008
+D00810,V03646,Electrical,Wiring Issue,Low,S005
+D00811,V03646,Suspension,Suspension Noise,High,S006
+D00812,V03650,Electrical,Wiring Issue,Medium,S005
+D00813,V03650,Battery,Charging Failure,Low,S004
+D00814,V03650,Steering,Alignment Issue,High,S007
+D00815,V03664,Suspension,Shock Absorber Failure,Low,S006
+D00816,V03664,Fuel System,Fuel Injection Issue,Critical,S010
+D00817,V03664,Fuel System,Fuel Injection Issue,Medium,S010
+D00818,V03671,Battery,Charging Failure,High,S004
+D00819,V03678,Engine,Oil Leakage,High,S002
+D00820,V03678,Battery,Battery Drain,Medium,S004
+D00821,V03701,Tyres,Tyre Pressure Issue,Critical,S008
+D00822,V03701,Brakes,Brake Noise,Critical,S001
+D00823,V03713,Suspension,Shock Absorber Failure,Low,S006
+D00824,V03713,Fuel System,Fuel Injection Issue,High,S010
+D00825,V03713,Steering,Steering Vibration,Low,S007
+D00826,V03724,Electrical,Wiring Issue,Low,S005
+D00827,V03724,Fuel System,Fuel Leakage,High,S010
+D00828,V03724,Battery,Charging Failure,Medium,S004
+D00829,V03728,Engine,Engine Noise,Medium,S002
+D00830,V03730,Steering,Steering Vibration,High,S007
+D00831,V03737,Engine,Oil Leakage,High,S002
+D00832,V03737,Engine,Oil Leakage,Medium,S002
+D00833,V03737,Engine,Oil Leakage,Low,S002
+D00834,V03742,Fuel System,Fuel Injection Issue,Medium,S010
+D00835,V03742,Transmission,Transmission Noise,Low,S003
+D00836,V03743,Battery,Charging Failure,Low,S004
+D00837,V03743,Steering,Steering Vibration,Low,S007
+D00838,V03750,Steering,Steering Vibration,Low,S007
+D00839,V03767,Fuel System,Fuel Leakage,Medium,S010
+D00840,V03767,Electrical,Sensor Failure,Low,S005
+D00841,V03767,Transmission,Transmission Noise,High,S003
+D00842,V03772,Tyres,Tyre Pressure Issue,Low,S008
+D00843,V03772,Brakes,Brake Noise,High,S001
+D00844,V03772,Steering,Steering Vibration,Low,S007
+D00845,V03776,Battery,Battery Drain,High,S004
+D00846,V03776,Brakes,Brake Noise,Medium,S001
+D00847,V03790,Engine,Engine Noise,High,S002
+D00848,V03790,Suspension,Shock Absorber Failure,High,S006
+D00849,V03790,Suspension,Shock Absorber Failure,Critical,S006
+D00850,V03796,Transmission,Gear Shifting Issue,High,S003
+D00851,V03796,Steering,Alignment Issue,Critical,S007
+D00852,V03802,Brakes,Brake Noise,Medium,S001
+D00853,V03802,Transmission,Gear Shifting Issue,Medium,S003
+D00854,V03802,Steering,Steering Vibration,Medium,S007
+D00855,V03825,Fuel System,Fuel Leakage,Medium,S010
+D00856,V03825,Cooling,Overheating,Medium,S009
+D00857,V03827,Steering,Steering Vibration,Low,S007
+D00858,V03838,Fuel System,Fuel Injection Issue,Low,S010
+D00859,V03838,Electrical,Wiring Issue,Low,S005
+D00860,V03860,Electrical,Wiring Issue,Low,S005
+D00861,V03860,Transmission,Gear Shifting Issue,Medium,S003
+D00862,V03860,Transmission,Transmission Noise,Medium,S003
+D00863,V03865,Cooling,Overheating,High,S009
+D00864,V03879,Tyres,Tyre Pressure Issue,Critical,S008
+D00865,V03879,Brakes,Brake Failure,Low,S001
+D00866,V03879,Steering,Steering Vibration,High,S007
+D00867,V03895,Cooling,Coolant Leakage,Medium,S009
+D00868,V03899,Steering,Alignment Issue,High,S007
+D00869,V03899,Engine,Oil Leakage,Low,S002
+D00870,V03899,Engine,Engine Noise,Low,S002
+D00871,V03907,Brakes,Brake Noise,Low,S001
+D00872,V03910,Cooling,Overheating,Medium,S009
+D00873,V03910,Cooling,Overheating,Low,S009
+D00874,V03925,Cooling,Overheating,Medium,S009
+D00875,V03925,Electrical,Wiring Issue,Medium,S005
+D00876,V03930,Steering,Alignment Issue,High,S007
+D00877,V03930,Tyres,Tyre Pressure Issue,Low,S008
+D00878,V03942,Fuel System,Fuel Injection Issue,Low,S010
+D00879,V03942,Battery,Battery Drain,Medium,S004
+D00880,V03946,Brakes,Brake Noise,High,S001
+D00881,V03961,Suspension,Shock Absorber Failure,Low,S006
+D00882,V03961,Fuel System,Fuel Injection Issue,Low,S010
+D00883,V03961,Steering,Steering Vibration,Medium,S007
+D00884,V03971,Battery,Charging Failure,High,S004
+D00885,V03971,Brakes,Brake Noise,Low,S001
+D00886,V03972,Electrical,Sensor Failure,Medium,S005
+D00887,V03975,Fuel System,Fuel Injection Issue,High,S010
+D00888,V03978,Fuel System,Fuel Leakage,High,S010
+D00889,V03989,Fuel System,Fuel Injection Issue,Low,S010
+D00890,V03989,Engine,Oil Leakage,Medium,S002
+D00891,V03997,Tyres,Uneven Wear,High,S008
+D00892,V03997,Tyres,Uneven Wear,High,S008
+D00893,V03999,Electrical,Wiring Issue,Critical,S005
+D00894,V03999,Engine,Oil Leakage,High,S002
+D00895,V03999,Electrical,Sensor Failure,Low,S005
+D00896,V04015,Battery,Battery Drain,Critical,S004
+D00897,V04015,Cooling,Coolant Leakage,Medium,S009
+D00898,V04015,Tyres,Uneven Wear,Medium,S008
+D00899,V04017,Brakes,Brake Noise,High,S001
+D00900,V04043,Suspension,Suspension Noise,Medium,S006
+D00901,V04043,Battery,Charging Failure,Medium,S004
+D00902,V04064,Fuel System,Fuel Leakage,Medium,S010
+D00903,V04064,Brakes,Brake Noise,Low,S001
+D00904,V04064,Engine,Oil Leakage,Low,S002
+D00905,V04067,Electrical,Wiring Issue,Medium,S005
+D00906,V04081,Suspension,Shock Absorber Failure,Medium,S006
+D00907,V04081,Steering,Steering Vibration,Low,S007
+D00908,V04087,Tyres,Tyre Pressure Issue,Low,S008
+D00909,V04087,Fuel System,Fuel Injection Issue,Critical,S010
+D00910,V04089,Fuel System,Fuel Leakage,Critical,S010
+D00911,V04093,Cooling,Coolant Leakage,Low,S009
+D00912,V04093,Engine,Engine Noise,Low,S002
+D00913,V04093,Fuel System,Fuel Injection Issue,Low,S010
+D00914,V04099,Electrical,Sensor Failure,High,S005
+D00915,V04099,Brakes,Brake Failure,Low,S001
+D00916,V04103,Suspension,Shock Absorber Failure,Low,S006
+D00917,V04103,Steering,Steering Vibration,Medium,S007
+D00918,V04103,Tyres,Uneven Wear,Critical,S008
+D00919,V04104,Battery,Battery Drain,Low,S004
+D00920,V04112,Brakes,Brake Noise,Low,S001
+D00921,V04112,Battery,Battery Drain,High,S004
+D00922,V04113,Steering,Alignment Issue,Low,S007
+D00923,V04115,Tyres,Uneven Wear,Medium,S008
+D00924,V04115,Tyres,Uneven Wear,Low,S008
+D00925,V04127,Steering,Steering Vibration,Low,S007
+D00926,V04127,Suspension,Suspension Noise,Medium,S006
+D00927,V04127,Battery,Battery Drain,Medium,S004
+D00928,V04147,Fuel System,Fuel Injection Issue,Medium,S010
+D00929,V04147,Tyres,Tyre Pressure Issue,High,S008
+D00930,V04152,Fuel System,Fuel Leakage,Medium,S010
+D00931,V04152,Brakes,Brake Noise,Low,S001
+D00932,V04166,Suspension,Suspension Noise,Low,S006
+D00933,V04166,Electrical,Sensor Failure,High,S005
+D00934,V04166,Transmission,Transmission Noise,Medium,S003
+D00935,V04195,Suspension,Suspension Noise,Low,S006
+D00936,V04210,Tyres,Uneven Wear,Low,S008
+D00937,V04215,Fuel System,Fuel Injection Issue,Medium,S010
+D00938,V04218,Steering,Alignment Issue,Low,S007
+D00939,V04218,Steering,Alignment Issue,Medium,S007
+D00940,V04224,Suspension,Suspension Noise,Low,S006
+D00941,V04224,Steering,Alignment Issue,Low,S007
+D00942,V04235,Engine,Oil Leakage,Medium,S002
+D00943,V04244,Brakes,Brake Failure,Low,S001
+D00944,V04244,Brakes,Brake Failure,High,S001
+D00945,V04253,Suspension,Shock Absorber Failure,Medium,S006
+D00946,V04253,Cooling,Coolant Leakage,Medium,S009
+D00947,V04258,Cooling,Coolant Leakage,High,S009
+D00948,V04259,Battery,Charging Failure,High,S004
+D00949,V04259,Battery,Battery Drain,Medium,S004
+D00950,V04260,Tyres,Uneven Wear,Critical,S008
+D00951,V04264,Engine,Oil Leakage,Medium,S002
+D00952,V04265,Engine,Oil Leakage,Critical,S002
+D00953,V04265,Transmission,Transmission Noise,Low,S003
+D00954,V04265,Electrical,Wiring Issue,High,S005
+D00955,V04279,Steering,Steering Vibration,High,S007
+D00956,V04282,Transmission,Gear Shifting Issue,Low,S003
+D00957,V04282,Suspension,Suspension Noise,Medium,S006
+D00958,V04282,Tyres,Uneven Wear,Low,S008
+D00959,V04299,Tyres,Tyre Pressure Issue,Medium,S008
+D00960,V04314,Battery,Battery Drain,Medium,S004
+D00961,V04316,Engine,Oil Leakage,High,S002
+D00962,V04336,Tyres,Tyre Pressure Issue,Critical,S008
+D00963,V04336,Cooling,Coolant Leakage,Low,S009
+D00964,V04336,Suspension,Suspension Noise,High,S006
+D00965,V04340,Engine,Oil Leakage,Medium,S002
+D00966,V04340,Fuel System,Fuel Leakage,Medium,S010
+D00967,V04344,Fuel System,Fuel Injection Issue,Medium,S010
+D00968,V04344,Cooling,Overheating,High,S009
+D00969,V04344,Electrical,Wiring Issue,High,S005
+D00970,V04346,Tyres,Uneven Wear,Low,S008
+D00971,V04346,Tyres,Tyre Pressure Issue,Low,S008
+D00972,V04353,Electrical,Sensor Failure,Low,S005
+D00973,V04369,Fuel System,Fuel Leakage,Low,S010
+D00974,V04369,Fuel System,Fuel Leakage,Low,S010
+D00975,V04369,Tyres,Uneven Wear,Low,S008
+D00976,V04373,Brakes,Brake Failure,High,S001
+D00977,V04373,Fuel System,Fuel Leakage,Low,S010
+D00978,V04386,Electrical,Sensor Failure,Low,S005
+D00979,V04386,Suspension,Shock Absorber Failure,Critical,S006
+D00980,V04422,Brakes,Brake Noise,High,S001
+D00981,V04422,Battery,Charging Failure,Medium,S004
+D00982,V04422,Tyres,Tyre Pressure Issue,Medium,S008
+D00983,V04429,Suspension,Suspension Noise,High,S006
+D00984,V04429,Transmission,Transmission Noise,Low,S003
+D00985,V04429,Engine,Engine Noise,Medium,S002
+D00986,V04433,Fuel System,Fuel Leakage,Low,S010
+D00987,V04433,Steering,Alignment Issue,Medium,S007
+D00988,V04440,Battery,Battery Drain,High,S004
+D00989,V04449,Fuel System,Fuel Leakage,Medium,S010
+D00990,V04449,Steering,Steering Vibration,Medium,S007
+D00991,V04449,Engine,Oil Leakage,Low,S002
+D00992,V04470,Suspension,Shock Absorber Failure,Medium,S006
+D00993,V04485,Suspension,Suspension Noise,High,S006
+D00994,V04505,Suspension,Suspension Noise,High,S006
+D00995,V04511,Fuel System,Fuel Leakage,Medium,S010
+D00996,V04527,Suspension,Shock Absorber Failure,Low,S006
+D00997,V04527,Brakes,Brake Failure,High,S001
+D00998,V04527,Brakes,Brake Noise,Low,S001
+D00999,V04529,Suspension,Suspension Noise,High,S006
+D01000,V04529,Engine,Engine Noise,Low,S002
+D01001,V04529,Battery,Charging Failure,Low,S004
+D01002,V04538,Fuel System,Fuel Injection Issue,High,S010
+D01003,V04538,Brakes,Brake Failure,Low,S001
+D01004,V04538,Battery,Battery Drain,Critical,S004
+D01005,V04540,Brakes,Brake Failure,Low,S001
+D01006,V04540,Electrical,Sensor Failure,Low,S005
+D01007,V04545,Brakes,Brake Failure,High,S001
+D01008,V04548,Fuel System,Fuel Leakage,Low,S010
+D01009,V04549,Fuel System,Fuel Leakage,Low,S010
+D01010,V04551,Battery,Charging Failure,Low,S004
+D01011,V04551,Steering,Steering Vibration,Low,S007
+D01012,V04567,Steering,Steering Vibration,Low,S007
+D01013,V04567,Tyres,Uneven Wear,Medium,S008
+D01014,V04575,Transmission,Transmission Noise,High,S003
+D01015,V04579,Tyres,Uneven Wear,High,S008
+D01016,V04579,Fuel System,Fuel Leakage,Medium,S010
+D01017,V04579,Fuel System,Fuel Leakage,Medium,S010
+D01018,V04593,Engine,Engine Noise,Low,S002
+D01019,V04612,Battery,Battery Drain,High,S004
+D01020,V04612,Battery,Charging Failure,Low,S004
+D01021,V04612,Battery,Charging Failure,Medium,S004
+D01022,V04613,Transmission,Gear Shifting Issue,Low,S003
+D01023,V04613,Battery,Battery Drain,High,S004
+D01024,V04613,Fuel System,Fuel Leakage,Critical,S010
+D01025,V04614,Transmission,Gear Shifting Issue,Low,S003
+D01026,V04614,Tyres,Uneven Wear,Medium,S008
+D01027,V04633,Battery,Battery Drain,Critical,S004
+D01028,V04633,Engine,Oil Leakage,Low,S002
+D01029,V04638,Tyres,Uneven Wear,Critical,S008
+D01030,V04646,Electrical,Wiring Issue,Low,S005
+D01031,V04658,Transmission,Gear Shifting Issue,Critical,S003
+D01032,V04659,Cooling,Coolant Leakage,Low,S009
+D01033,V04674,Cooling,Coolant Leakage,Low,S009
+D01034,V04674,Transmission,Gear Shifting Issue,Low,S003
+D01035,V04674,Steering,Steering Vibration,Medium,S007
+D01036,V04677,Tyres,Uneven Wear,Medium,S008
+D01037,V04677,Steering,Steering Vibration,Medium,S007
+D01038,V04677,Suspension,Shock Absorber Failure,High,S006
+D01039,V04686,Electrical,Wiring Issue,Low,S005
+D01040,V04687,Suspension,Shock Absorber Failure,Low,S006
+D01041,V04687,Engine,Oil Leakage,Medium,S002
+D01042,V04687,Fuel System,Fuel Leakage,Medium,S010
+D01043,V04692,Fuel System,Fuel Injection Issue,High,S010
+D01044,V04700,Battery,Battery Drain,Medium,S004
+D01045,V04700,Cooling,Coolant Leakage,Medium,S009
+D01046,V04700,Steering,Steering Vibration,High,S007
+D01047,V04703,Tyres,Tyre Pressure Issue,Medium,S008
+D01048,V04703,Battery,Charging Failure,Low,S004
+D01049,V04717,Suspension,Suspension Noise,Low,S006
+D01050,V04739,Transmission,Gear Shifting Issue,High,S003
+D01051,V04739,Steering,Alignment Issue,Critical,S007
+D01052,V04745,Tyres,Tyre Pressure Issue,Low,S008
+D01053,V04745,Transmission,Gear Shifting Issue,High,S003
+D01054,V04758,Transmission,Transmission Noise,Critical,S003
+D01055,V04758,Battery,Charging Failure,High,S004
+D01056,V04763,Transmission,Transmission Noise,Low,S003
+D01057,V04763,Battery,Charging Failure,High,S004
+D01058,V04763,Steering,Steering Vibration,Low,S007
+D01059,V04773,Engine,Engine Noise,Medium,S002
+D01060,V04773,Tyres,Uneven Wear,Low,S008
+D01061,V04793,Electrical,Sensor Failure,Low,S005
+D01062,V04793,Fuel System,Fuel Injection Issue,Medium,S010
+D01063,V04793,Engine,Oil Leakage,Low,S002
+D01064,V04811,Brakes,Brake Failure,High,S001
+D01065,V04849,Brakes,Brake Noise,High,S001
+D01066,V04863,Transmission,Transmission Noise,Low,S003
+D01067,V04867,Suspension,Suspension Noise,Medium,S006
+D01068,V04867,Battery,Battery Drain,Medium,S004
+D01069,V04871,Steering,Steering Vibration,Medium,S007
+D01070,V04878,Fuel System,Fuel Injection Issue,Low,S010
+D01071,V04887,Battery,Battery Drain,Low,S004
+D01072,V04887,Brakes,Brake Noise,Medium,S001
+D01073,V04899,Fuel System,Fuel Leakage,High,S010
+D01074,V04905,Tyres,Uneven Wear,Medium,S008
+D01075,V04905,Brakes,Brake Noise,Low,S001
+D01076,V04907,Fuel System,Fuel Injection Issue,Medium,S010
+D01077,V04909,Brakes,Brake Failure,High,S001
+D01078,V04909,Cooling,Overheating,High,S009
+D01079,V04913,Tyres,Tyre Pressure Issue,High,S008
+D01080,V04913,Tyres,Uneven Wear,High,S008
+D01081,V04931,Suspension,Shock Absorber Failure,Low,S006
+D01082,V04933,Battery,Battery Drain,Low,S004
+D01083,V04936,Brakes,Brake Failure,Critical,S001
+D01084,V04936,Electrical,Sensor Failure,Low,S005
+D01085,V04945,Steering,Alignment Issue,Medium,S007
+D01086,V04947,Tyres,Uneven Wear,Medium,S008
+D01087,V04947,Suspension,Suspension Noise,Medium,S006
+D01088,V04947,Engine,Oil Leakage,Low,S002
+D01089,V04956,Tyres,Uneven Wear,Medium,S008
+D01090,V04956,Cooling,Overheating,Medium,S009
+D01091,V04980,Tyres,Tyre Pressure Issue,Low,S008
+D01092,V04980,Tyres,Uneven Wear,High,S008
+D01093,V04980,Fuel System,Fuel Injection Issue,Medium,S010
+D01094,V04991,Engine,Engine Noise,High,S002
+D01095,V04998,Battery,Charging Failure,High,S004
+D01096,V04998,Battery,Battery Drain,Low,S004
+D01097,V04998,Steering,Steering Vibration,High,S007
