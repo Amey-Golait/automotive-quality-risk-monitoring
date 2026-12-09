@@ -144,7 +144,7 @@ python src/generate_data.py
 ### 6. Launch the dashboard
 
 ```bash
-streamlit run dashboards/app.py
+python -m streamlit run dashboards/Executive_Overview.py
 ```
 
 ## Risk Classification
